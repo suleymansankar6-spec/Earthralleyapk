@@ -1,0 +1,53 @@
+name: Build Toprak Rallisi 4 IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "Toprak Rallisi 4.html"
+      - "ios/**"
+      - ".github/workflows/ios.yml"
+
+jobs:
+  build:
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare iOS resources
+        run: |
+          cp "Toprak Rallisi 4.html" ios/ToprakRallisi4/index.html
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.4.app
+
+      - name: Build unsigned IPA
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project ios/ToprakRallisi4.xcodeproj \
+            -scheme ToprakRallisi4 \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_STYLE=Manual \
+            build
+
+          APP_PATH="$(find build/DerivedData -type d -name 'ToprakRallisi4.app' -print -quit)"
+          test -n "$APP_PATH"
+          mkdir -p build/Payload
+          cp -R "$APP_PATH" build/Payload/
+          cd build
+          zip -r Toprak-Rallisi-4.ipa Payload
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: Toprak-Rallisi-4-IPA
+          path: build/Toprak-Rallisi-4.ipa

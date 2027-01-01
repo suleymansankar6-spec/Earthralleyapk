@@ -1,0 +1,222 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        1A0000000000000000000001 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000011 /* App.swift */; };
+        1A0000000000000000000002 /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000012 /* index.html */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        1A0000000000000000000011 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+        1A0000000000000000000012 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
+        1A0000000000000000000013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        1A0000000000000000000014 /* ToprakRallisi4.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToprakRallisi4.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        1A0000000000000000000021 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        1A0000000000000000000031 = {
+            isa = PBXGroup;
+            children = (
+                1A0000000000000000000032 /* ToprakRallisi4 */,
+                1A0000000000000000000033 /* Products */,
+            );
+            sourceTree = "<group>";
+        };
+        1A0000000000000000000032 /* ToprakRallisi4 */ = {
+            isa = PBXGroup;
+            children = (
+                1A0000000000000000000011 /* App.swift */,
+                1A0000000000000000000012 /* index.html */,
+                1A0000000000000000000013 /* Info.plist */,
+            );
+            path = ToprakRallisi4;
+            sourceTree = "<group>";
+        };
+        1A0000000000000000000033 /* Products */ = {
+            isa = PBXGroup;
+            children = (
+                1A0000000000000000000014 /* ToprakRallisi4.app */,
+            );
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        1A0000000000000000000041 /* ToprakRallisi4 */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = 1A0000000000000000000061 /* Build configuration list for PBXNativeTarget "ToprakRallisi4" */;
+            buildPhases = (
+                1A0000000000000000000051 /* Sources */,
+                1A0000000000000000000021 /* Frameworks */,
+                1A0000000000000000000052 /* Resources */,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = ToprakRallisi4;
+            productName = ToprakRallisi4;
+            productReference = 1A0000000000000000000014 /* ToprakRallisi4.app */;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        1A0000000000000000000003 /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = 1;
+                LastSwiftUpdateCheck = 1600;
+                LastUpgradeCheck = 1600;
+                TargetAttributes = {
+                    1A0000000000000000000041 = {
+                        CreatedOnToolsVersion = 16.0;
+                        LastSwiftMigration = 1600;
+                    };
+                };
+            };
+            buildConfigurationList = 1A0000000000000000000062 /* Build configuration list for PBXProject "ToprakRallisi4" */;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = 1A0000000000000000000031;
+            productRefGroup = 1A0000000000000000000033 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (1A0000000000000000000041 /* ToprakRallisi4 */);
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        1A0000000000000000000052 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                1A0000000000000000000002 /* index.html in Resources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        1A0000000000000000000051 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                1A0000000000000000000001 /* App.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        1A0000000000000000000071 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_IDENTITY = "";
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = ToprakRallisi4/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+                LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+                PRODUCT_BUNDLE_IDENTIFIER = com.toprallisi.game;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SDKROOT = iphoneos;
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        1A0000000000000000000072 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_IDENTITY = "";
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = ToprakRallisi4/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+                LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+                PRODUCT_BUNDLE_IDENTIFIER = com.toprallisi.game;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SDKROOT = iphoneos;
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+        1A0000000000000000000073 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                COPY_PHASE_STRIP = NO;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                GCC_NO_COMMON_BLOCKS = YES;
+                MTL_FAST_MATH = YES;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+            };
+            name = Debug;
+        };
+        1A0000000000000000000074 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                COPY_PHASE_STRIP = NO;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                GCC_NO_COMMON_BLOCKS = YES;
+                MTL_FAST_MATH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_COMPILATION_MODE = wholemodule;
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        1A0000000000000000000061 /* Build configuration list for PBXNativeTarget "ToprakRallisi4" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                1A0000000000000000000071 /* Debug */,
+                1A0000000000000000000072 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        1A0000000000000000000062 /* Build configuration list for PBXProject "ToprakRallisi4" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                1A0000000000000000000073 /* Debug */,
+                1A0000000000000000000074 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = 1A0000000000000000000003 /* Project object */;
+}
