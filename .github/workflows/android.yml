@@ -1,4 +1,3 @@
-
 name: Build Toprak Rallisi 4 APK
 
 on:
@@ -21,6 +20,9 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
@@ -31,7 +33,7 @@ jobs:
           mkdir -p app/src/main/assets
           mkdir -p app/src/main/java/com/toprallisi/game
 
-          cp "Toprak rallisi 4.html" app/src/main/assets/index.html
+          cp "Toprak Rallisi 4.html" app/src/main/assets/index.html
 
           cat > settings.gradle <<'EOF'
           pluginManagement {
@@ -79,8 +81,10 @@ jobs:
 
           cat > app/src/main/AndroidManifest.xml <<'EOF'
           <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+              <uses-permission android:name="android.permission.INTERNET"/>
               <application
                   android:label="Toprak Rallisi 4"
+                  android:usesCleartextTraffic="true"
                   android:theme="@android:style/Theme.Material.Light.NoActionBar">
                   <activity
                       android:name=".MainActivity"
@@ -111,6 +115,7 @@ jobs:
                   WebView webView = new WebView(this);
                   webView.getSettings().setJavaScriptEnabled(true);
                   webView.getSettings().setDomStorageEnabled(true);
+                  webView.getSettings().setAllowFileAccess(true);
                   webView.setWebViewClient(new WebViewClient());
 
                   setContentView(webView);
